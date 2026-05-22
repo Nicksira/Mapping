@@ -1,0 +1,6 @@
+# ไฟล์ที่ห้ามเอาขึ้น GitHub
+service_catalog.db
+__pycache__/
+.env
+.DS_Store
+*.pyc
